@@ -123,7 +123,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -131,7 +131,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -142,7 +142,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -150,7 +150,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -168,7 +168,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -176,7 +176,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -187,7 +187,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -195,7 +195,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -213,7 +213,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -221,7 +221,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -232,7 +232,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -240,7 +240,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -258,7 +258,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -266,7 +266,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
@@ -277,7 +277,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3  object-cover"
-                  src="../../../public/T2.jpg"
+                  src="/T2.jpg"
                   alt=""
                 />
                 <h2 className="whitespace-nowrap font-[font2] text-[8vw] text-center leading-[0.8] pt-5 uppercase">
@@ -285,7 +285,7 @@ function FullScreenNav() {
                 </h2>
                 <img
                   className="h-30 w-60 shrink-0 rounded-full py-3 object-cover"
-                  src="../../../public/T1.jpg"
+                  src="/T1.jpg"
                   alt=""
                 />
               </div>
